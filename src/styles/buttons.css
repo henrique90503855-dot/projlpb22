@@ -1,0 +1,6 @@
+.btn-primary, .btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; width: 100%; padding: .825rem 1.5rem; border-radius: 999px; font-size: var(--fs-sm); font-weight: var(--fw-bold); border: 2px solid transparent; transition: .2s ease; }
+.btn-primary { background: var(--primary-color); color: var(--light-text-color); }
+.btn-primary:hover { background: transparent; color: var(--primary-color); border-color: var(--primary-color); }
+.btn-secondary { background: transparent; color: var(--primary-color); border-color: var(--primary-color); }
+.btn-secondary:hover { background: var(--primary-color); color: var(--light-text-color); }
+.btn-primary:disabled { opacity: .65; cursor: wait; }
